@@ -23,7 +23,7 @@ You can apply navigation bar colors in your project as following:
     ...
 </resources>
 ```
-Safest color value is `@android:color/black`, other possible values are `#5f000000` (semi-transparent), `@android:color/transparent`
+Safest color value is `@android:color/black`, other possible values are `#5f000000` (semi-transparent), `@android:color/transparent`. You might also want to make navigation bar transparent for dark theme and keep it opaque black for daylight theme, which would keep good icons contrast on majority of devices.
 
 3. `res/values-v29/colors.xml`
 
