@@ -14,7 +14,7 @@ You can apply navigation bar colors in your project as following:
 </resources>
 ```
 
-2. `res/values-v23/colors.xml`, color or your choice for API [v23..v29)
+2. `res/values-v23/colors.xml`, color or your choice for API `[v23..v29)`
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
