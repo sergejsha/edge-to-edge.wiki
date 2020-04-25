@@ -1,4 +1,4 @@
-Although transparent navigation bar can be configured starting from API level `v23`, such a configuration can cause contrast issues to the navigation icons on devices with white navigation icons (see https://github.com/beworker/edge-to-edge/issues/1), while look absolutely good on other devices with gray navigation icons like on HUAWEI devices. Fully transparent navigation bar is safe to use starting from API level `v29`. 
+Although transparent navigation bar can be configured starting from API level `v23`, such a configuration can cause contrast issues to the navigation icons on devices with white navigation icons (see [this issue](https://github.com/beworker/edge-to-edge/issues/1)), while look absolutely good on other devices with gray navigation icons like on HUAWEI devices. Fully transparent navigation bar is safe to use starting from API level `v29`. 
 
 Thus applying full, partial or no transparency for `[v23..v29)` devices is your decision and responsibility as a developer. The library doesn't enforce it by any means.
 
